@@ -27,7 +27,7 @@ Os nomes das curvas aparecem na tela quando você passa por elas.
 
 ## Carros
 
-Quatro modelos genéricos (sem marcas): compacto, sedã, hatch esportivo e perua. A carroceria é gerada por seções (capô, para-brisa e teto curvos, vidros, caixas de roda) e as rodas têm liga de 5 raios, disco e pinça de freio. Oito cores.
+Quatro modelos genéricos (sem marcas): compacto, sedã, hatch esportivo e perua. A carroceria é gerada por seções, com vincos laterais, caixas de roda com acabamento, vidros translúcidos que deixam ver o interior (bancos, painel, volante), grade, faróis, lanternas em barra, difusor, escapamento, placa, frisos e maçanetas. As rodas têm liga de 5 raios, disco e pinça de freio. Oito cores.
 
 ## Controles
 
