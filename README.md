@@ -29,6 +29,13 @@ Os nomes das curvas aparecem na tela quando você passa por elas.
 
 Quatro modelos genéricos (sem marcas): compacto, sedã, hatch esportivo e perua. A carroceria é gerada por seções, com vincos laterais, caixas de roda com acabamento, vidros translúcidos que deixam ver o interior (bancos, painel, volante), grade, faróis, lanternas em barra, difusor, escapamento, placa, frisos e maçanetas. As rodas têm liga de 5 raios, disco e pinça de freio. Oito cores.
 
+## Opções da corrida
+
+- **Adversários:** de 0 a 15 carros controlados pela IA.
+- **Posição de largada:** da pole (1º) até o último lugar do grid.
+- **Voltas:** 1, 2, 3 ou 5.
+- **Resolução:** PSP 480×272 ou 480p 854×480.
+
 ## Controles
 
 | Ação | Teclado |
